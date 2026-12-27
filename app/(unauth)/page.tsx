@@ -4,6 +4,9 @@ import Mission from '@/features/mission';
 import EventsList from '@/features/events-list';
 import { MembersWall, StartupsDirectory } from '@/features/directory';
 import Sponsors from '@/features/sponsors';
+import Faq from '@/features/faq';
+import { JsonLd } from '@/components/json-ld';
+import { homeSchema } from '@/lib/schema';
 import { communityEvents } from '@/data/events';
 import { members } from '@/data/members';
 import { communityStartups } from '@/data/startups';
@@ -16,11 +19,13 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
+      <JsonLd data={homeSchema()} />
       <Hero sponsor={heroSponsor} />
       <Mission />
       <EventsList events={communityEvents} />
       <StartupsDirectory startups={communityStartups} />
       <MembersWall members={members} />
+      <Faq />
       <Sponsors sponsors={sponsors} />
     </>
   );

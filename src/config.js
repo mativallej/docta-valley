@@ -5,8 +5,8 @@ const SITE = {
   basePathname: '/',
   trailingSlash: false,
 
-  title: 'Docta Valley - Conectando Founders y Builders Tech',
-  description: 'Comunidad que conecta founders y builders tech en Córdoba. Ponemos el espacio para propagar ideas, hacer match y generar startups cordobesas.',
+  title: 'Comunidad de founders y builders en Córdoba | Docta Valley',
+  description: 'Docta Valley es la comunidad sin fines de lucro de founders y builders tech de Córdoba, Argentina. Meetups, startups y un grupo de más de 300 personas.',
   keywords: 'startups, tech, córdoba, argentina, founders, builders, comunidad',
 };
 
