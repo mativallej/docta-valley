@@ -52,6 +52,15 @@ const nextConfig: NextConfig = {
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
   },
 
+  // Old pages that no longer exist
+  async redirects() {
+    return [
+      { source: '/about', destination: '/#comunidad', permanent: false },
+      { source: '/events', destination: '/#events', permanent: false },
+      { source: '/:page(blog|guias|mentorias)', destination: '/', permanent: false },
+    ];
+  },
+
   // HTTP header optimizations
   async headers() {
     return [

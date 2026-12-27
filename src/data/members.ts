@@ -5,7 +5,7 @@ export const members: Member[] = [
     id: '1',
     name: 'Matias Vallejos',
     role: 'founder',
-    bio: 'Product Engineer | tegu.ar',
+    bio: 'Founder de Tegu',
     image_url: '/members/matias-vallejos.jpg',
     links: {
       twitter: 'https://x.com/mativallej_',
@@ -17,7 +17,7 @@ export const members: Member[] = [
     id: '2',
     name: 'Lucas Nasich',
     role: 'founder',
-    bio: 'Founder at Mercantis | Córdoba, Argentina',
+    bio: 'Founder de Mercantis',
     image_url: '/members/lucas-nasich.jpeg',
     links: {
       twitter: 'https://twitter.com/lucasnasich',
@@ -29,7 +29,7 @@ export const members: Member[] = [
     id: '3',
     name: 'Leandro Pisaroni',
     role: 'member',
-    bio: '💰 Investor & Partner at Kalei Ventures | 🌎 Córdoba, Argentina',
+    bio: 'General Partner en Kalei Ventures',
     image_url: '/members/leandro-pisaroni.jpeg',
     links: {
       twitter: 'https://twitter.com/nanopisaroni',
@@ -41,7 +41,7 @@ export const members: Member[] = [
     id: '4',
     name: 'Sebastián Rinaldi',
     role: 'member',
-    bio: '🤖 Founder at Laburen | AI & Data Science | 🌎 Córdoba, Argentina',
+    bio: 'Founder y CEO de Laburen',
     image_url: '/members/seba-rinaldi.jpeg',
     links: {
       twitter: 'https://twitter.com/ssebita_r',
@@ -53,7 +53,7 @@ export const members: Member[] = [
     id: "5",
     name: "Luciano Joaquín Alfonso",
     role: "member",
-    bio: "CEO & Founder at Jobly | Córdoba, Argentina",
+    bio: 'Founder y CEO de Jobly',
     image_url: '/members/luciano-joaquin-alfonso.jpeg',
     links: {
       linkedin:
@@ -64,7 +64,7 @@ export const members: Member[] = [
     id: "6",
     name: "Matias Sidler",
     role: "member",
-    bio: "CTO & Co-Founder at Chatsell | AI Enthusiast",
+    bio: 'CTO y cofounder de Chatsell',
     image_url: '/members/matias-sidler.jpeg',
     links: {
       linkedin: "https://www.linkedin.com/in/matias-sidler-chatsell",
@@ -87,7 +87,7 @@ export const members: Member[] = [
     id: "8",
     name: "Ivan Hadrowa",
     role: "member",
-    bio: "CEO & Co-Founder at Chatsell | Córdoba, Argentina",
+    bio: 'CEO y cofounder de Chatsell',
     image_url: '/members/ivan-hadrowa.jpeg',
     links: {
       linkedin: "https://www.linkedin.com/in/ivanhadrowa/",
@@ -109,7 +109,7 @@ export const members: Member[] = [
     id: "10",
     name: "Juan Rios",
     role: "member",
-    bio: "Software Engineer - COO Phorus Group",
+    bio: 'COO de Phorus Group',
     image_url: '/members/juan-rios.jpeg',
     links: {
       linkedin: "https://www.linkedin.com/in/jir125/",
@@ -120,7 +120,7 @@ export const members: Member[] = [
     id: '11',
     name: 'Lucas Segurola',
     role: 'member',
-    bio: 'Co-Founder at Tegu | Córdoba, Argentina',
+    bio: 'Cofounder de Tegu',
     image_url: '/members/lucas-segurola.jpeg',
     links: {
       linkedin: 'https://www.linkedin.com/in/lucassegurola/',
@@ -131,7 +131,7 @@ export const members: Member[] = [
     id: '12',
     name: 'Walter Ezequiel Obreque',
     role: 'member',
-    bio: 'Full-Stack Software Engineer | React Native, React, Express, TypeScript & .NET | tegu.ar',
+    bio: 'Full-Stack Software Engineer en Tegu',
     image_url: '/members/ezequiel-obreque.jpeg',
     links: {
       linkedin: 'https://www.linkedin.com/in/walter-ezequiel-obreque-252aab181/',

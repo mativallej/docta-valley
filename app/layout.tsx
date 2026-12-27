@@ -1,8 +1,6 @@
 import { SITE } from 'src/config';
-import Providers from '@/context/providers';
 import { cn } from "@/lib/utils"
 import { Analytics } from '@vercel/analytics/react';
-import { Toaster } from 'sonner';
 import { GeistSans } from 'geist/font/sans';
 import { GeistMono } from 'geist/font/mono';
 import { Metadata, Viewport } from 'next';
@@ -19,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.BASE_URL || 'https://www.doctavalley.com.ar'),
   title: {
     default: SITE.title,
-    template: `%s | ${SITE.title}`,
+    template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
   keywords: SITE.keywords,
@@ -54,7 +52,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="es-AR"
-      suppressHydrationWarning={true}
       className={cn("scroll-smooth", GeistSans.variable, GeistMono.variable)}
     >
       <body
@@ -64,13 +61,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           GeistMono.variable
         )}
       >
-        <Providers>
-          <div className="flex min-h-screen flex-col">
-            {children}
-          </div>
-        </Providers>
+        <div className="flex min-h-screen flex-col">
+          {children}
+        </div>
         <Analytics />
-        <Toaster richColors position="top-right" closeButton />
       </body>
     </html>
   );

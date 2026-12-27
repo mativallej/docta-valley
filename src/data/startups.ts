@@ -7,7 +7,7 @@ export const communityStartups: CommunityStartup[] = [
     name: 'Tegu',
     image_url: '/logos/tegu.jpeg',
     location: 'Córdoba, Argentina',
-    description: 'Confianza que genera trabajo. Servicios del hogar con IA 🇦🇷',
+    description: 'Confianza que genera trabajo. Servicios del hogar con IA.',
     status: 'launched',
     launchDate: '2026-01-01',
     founders: [
@@ -30,7 +30,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/walter-ezequiel-obreque-252aab181/',
       },
     ],
-    category: { id: 10, label: 'Marketplace', emoji: '🏪' },
+    category: { id: 10, label: 'Marketplace' },
     tags: ['Marketplace', 'HomeServices', 'AI'],
     links: {
       website: 'https://tegu.ar',
@@ -54,7 +54,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/lucasnasich/',
       },
     ],
-    category: { id: 14, label: 'E-commerce', emoji: '' },
+    category: { id: 14, label: 'E-commerce' },
     tags: ['Ecommerce', 'WhatsApp', 'SaaS'],
     links: {
       website: 'https://mercantis.io',
@@ -77,7 +77,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/sebastianrinaldi/',
       },
     ],
-    category: { id: 8, label: 'AI/ML', emoji: '🤖' },
+    category: { id: 8, label: 'IA' },
     tags: ['AI', 'Automation', 'SaaS'],
     links: {
       website: 'https://laburen.com/',
@@ -102,7 +102,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/ataschz/',
       },
     ],
-    category: { id: 8, label: 'AI/ML', emoji: '🤖' },
+    category: { id: 8, label: 'IA' },
     tags: ['Travel', 'Automation', 'AI'],
     links: {
       website: 'https://trama.so/es',
@@ -127,7 +127,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/jir125/',
       },
     ],
-    category: { id: 9, label: 'Other', emoji: '🧩' },
+    category: { id: 9, label: 'Software' },
     tags: ['Cloud', 'Automation', 'DevOps'],
     links: {
       website: 'https://syncedbits.com/',
@@ -152,7 +152,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/gaston-dg/',
       },
     ],
-    category: { id: 9, label: 'Other', emoji: '🧩' },
+    category: { id: 9, label: 'Software' },
     tags: ['Software', 'Innovation', 'DigitalTransformation'],
     links: {
       website: 'https://www.rocbird.io/',
@@ -177,7 +177,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/tomas-dascola-622008187/',
       },
     ],
-    category: { id: 10, label: 'Marketplace', emoji: '🏪' },
+    category: { id: 10, label: 'Marketplace' },
     tags: ['Marketplace', 'HomeServices', 'AI'],
     links: {
       website: 'https://www.clickie.com.ar/',
@@ -207,7 +207,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/ivanhadrowa/',
       },
     ],
-    category: { id: 11, label: 'AI/SaaS', emoji: '' },
+    category: { id: 8, label: 'IA' },
     tags: ['AI', 'SaaS', 'sales'],
     links: {
       website: 'https://chatsell.net',
@@ -220,8 +220,7 @@ export const communityStartups: CommunityStartup[] = [
     name: 'Phorus Group',
     image_url: 'https://storage.googleapis.com/phorus-group-utils/logo-10.png',
     location: 'Estonia',
-    description:
-      'Phorus Group ofrece desarrollo de software a medida, consultoría y auditorías tecnológicas para empresas. Optimizamos procesos, implementamos soluciones seguras y escalables, y evaluamos sus sistemas actuales para identificar mejoras. Nuestro enfoque práctico garantiza resultados concretos: mayor eficiencia operativa, reducción de riesgos técnicos y preparación para el crecimiento con infraestructura robusta.',
+    description: 'Desarrollo de software a medida, consultoría y auditorías tecnológicas para empresas que necesitan escalar.',
     status: 'launched',
     launchDate: '2022-10-11',
     founders: [
@@ -232,7 +231,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/jir125/',
       },
     ],
-    category: { id: 12, label: 'Software Consulting', emoji: '' },
+    category: { id: 9, label: 'Software' },
     tags: [],
     links: {
       website: 'https://phorus.group',
@@ -245,8 +244,7 @@ export const communityStartups: CommunityStartup[] = [
     name: 'INNO Prospect',
     image_url: '/logos/inno.jpeg',
     location: 'Villa María, Córdoba, Argentina',
-    description:
-      'Ayudamos a empresas B2B a conectarse con su cliente ideal, comunicando eficientemente su propuesta de valor a través de campañas de cold email, generando conexiones y oportunidades de venta.',
+    description: 'Prospección B2B con IA: conecta empresas con su cliente ideal a través de campañas de cold email.',
     status: 'launched',
     launchDate: '2024-03-01',
     founders: [
@@ -257,7 +255,7 @@ export const communityStartups: CommunityStartup[] = [
         linkedin: 'https://www.linkedin.com/in/francisco-botta/',
       },
     ],
-    category: { id: 13, label: 'B2B Marketing', emoji: '📧' },
+    category: { id: 13, label: 'Marketing B2B' },
     tags: ['B2B', 'Marketing', 'Sales', 'Email'],
     links: {
       website: 'https://innoprospect.com/',
@@ -276,7 +274,7 @@ export const communityStartups: CommunityStartup[] = [
     status: 'launched',
     launchDate: '2025-01-01',
     founders: [],
-    category: { id: 11, label: 'Loyalty', emoji: '🤝' },
+    category: { id: 11, label: 'Fidelización' },
     tags: ['Loyalty', 'CRM', 'Retention'],
     links: {
       website: 'https://fidelando.ar/',

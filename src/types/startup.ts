@@ -34,6 +34,5 @@ export interface Founder {
 export interface StartupCategory {
   id: number;
   label: string;
-  emoji: string;
 }
 
