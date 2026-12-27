@@ -9,7 +9,7 @@ export const members: Member[] = [
     image_url: '/members/matias-vallejos.jpg',
     links: {
       twitter: 'https://x.com/mativallej_',
-      linkedin: 'https://www.linkedin.com/mativallej',
+      linkedin: 'https://www.linkedin.com/in/mativallej/',
       website: 'https://matiasvallejos.com',
     },
   },
@@ -17,12 +17,12 @@ export const members: Member[] = [
     id: '2',
     name: 'Lucas Nasich',
     role: 'founder',
-    bio: '🚀 CEO & Co-Founder at Curval | 🌎 Córdoba, Argentina',
+    bio: 'Founder at Mercantis | Córdoba, Argentina',
     image_url: '/members/lucas-nasich.jpeg',
     links: {
       twitter: 'https://twitter.com/lucasnasich',
       linkedin: 'https://linkedin.com/in/lucasnasich',
-      website: 'https://curval.io'
+      website: 'https://mercantis.io'
     },
   },
   {
@@ -57,7 +57,7 @@ export const members: Member[] = [
     image_url: '/members/luciano-joaquin-alfonso.jpeg',
     links: {
       linkedin:
-        "https://www.linkedin.com/in/ljalfonso?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+        "https://www.linkedin.com/in/ljalfonso/",
     },
   },
   {
@@ -81,7 +81,6 @@ export const members: Member[] = [
     links: {
       twitter: 'https://twitter.com/Carly23p',
       linkedin: 'https://linkedin.com/in/carla-palmieri',
-      website: 'https://curval.io'
     },
   },
   {

@@ -9,6 +9,17 @@ import { StartupCardCategories } from './startup-card-categories';
 import StartupTags from './startup-tags';
 import { useState, useRef } from 'react';
 
+function CardBody({ href, children }: { href?: string; children: React.ReactNode }) {
+  const className = 'block w-full h-full';
+  return href ? (
+    <Link href={href} className={className} target="_blank" rel="noopener noreferrer">
+      {children}
+    </Link>
+  ) : (
+    <div className={className}>{children}</div>
+  );
+}
+
 export function StartupCard({ startup, index }: { startup: CommunityStartup; index: number }) {
   const [position, setPosition] = useState({ x: 0, y: 0 });
   const [opacity, setOpacity] = useState(0);
@@ -71,7 +82,7 @@ export function StartupCard({ startup, index }: { startup: CommunityStartup; ind
       onMouseLeave={handleMouseLeave}
       className="group relative rounded-[var(--radius-md)] border border-[var(--border)] bg-[var(--surface)] p-6 h-full w-full transition-all duration-200 hover:border-[var(--primary)]/20 hover:-translate-y-px"
     >
-      <Link href={`${startup.links.website}`} className="block w-full h-full" target="_blank">
+      <CardBody href={startup.links.website || startup.links.linkedin}>
         <input
           aria-hidden="true"
           className="pointer-events-none absolute left-0 top-0 z-10 h-full w-full cursor-default rounded-[var(--radius-md)] border border-[var(--primary)]/30 transition-opacity duration-500 placeholder:select-none"
@@ -150,7 +161,7 @@ export function StartupCard({ startup, index }: { startup: CommunityStartup; ind
             </div>
           </div>
         </div>
-      </Link>
+      </CardBody>
 
       {startup.founders && startup.founders.length > 0 && (
         <StartupFounders founders={startup.founders} />

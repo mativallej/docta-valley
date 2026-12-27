@@ -15,7 +15,7 @@ export const communityStartups: CommunityStartup[] = [
         id: '1',
         name: 'Matias Vallejos',
         image_url: '/members/matias-vallejos.jpg',
-        linkedin: 'https://www.linkedin.com/in/matias-vallejos/',
+        linkedin: 'https://www.linkedin.com/in/mativallej/',
       },
       {
         id: '2',
@@ -64,7 +64,6 @@ export const communityStartups: CommunityStartup[] = [
     category: { id: 1, label: 'EdTech', emoji: '📚' },
     tags: ['AI', 'Productivity', 'Education'],
     links: {
-      website: 'https://curval.io/',
       github: 'https://github.com/techcba',
     },
     teamSize: '2-10',
@@ -95,19 +94,19 @@ export const communityStartups: CommunityStartup[] = [
     teamSize: '2-10',
     funding: 'Bootstrapped',
   },
-  // 3. Retrip
+  // 3. Trama (antes Retrip)
   {
     id: '2',
-    name: 'Retrip',
-    image_url: '/logos/retrip.jpeg',
+    name: 'Trama',
+    image_url: '/logos/trama.png',
     location: 'Córdoba, Argentina',
-    description: 'Agente conversacional con IA para el sector turístico.',
+    description: 'Empleados de IA que atienden y venden por WhatsApp para negocios de turismo.',
     status: 'launched',
-    launchDate: '2024-01-01',
+    launchDate: '2026-03-01',
     founders: [
       {
         id: '3',
-        name: 'Ata Sanchez',
+        name: 'Ata Herrera',
         image_url: '/members/ata-sanchez.jpg',
         linkedin: 'https://www.linkedin.com/in/ataschz/',
       },
@@ -115,7 +114,7 @@ export const communityStartups: CommunityStartup[] = [
     category: { id: 8, label: 'AI/ML', emoji: '🤖' },
     tags: ['Travel', 'Automation', 'AI'],
     links: {
-      website: 'https://retrip.io/',
+      website: 'https://trama.so/es',
     },
     teamSize: '2-10',
     funding: 'Pre-seed',
@@ -193,13 +192,13 @@ export const communityStartups: CommunityStartup[] = [
       website: 'https://www.clickie.com.ar/',
     },
     teamSize: '2-10',
-    funding: 'Bootstrapped',
+    funding: 'Angel',
   },
   {
     id: '9',
     name: 'Chatsell',
     image_url: '/logos/chatsell.png',
-    location: 'Cordoba, Argentina',
+    location: 'Córdoba, Argentina',
     description: 'Automatización de ventas y atención al cliente a través de Inteligencia Artificial.',
     status: 'launched',
     launchDate: '2024-01-01',
@@ -223,7 +222,7 @@ export const communityStartups: CommunityStartup[] = [
       website: 'https://chatsell.net',
     },
     teamSize: '1-10',
-    funding: 'bootstrapped',
+    funding: 'Bootstrapped',
   },
   {
     id: '10',
@@ -248,7 +247,7 @@ export const communityStartups: CommunityStartup[] = [
       website: 'https://phorus.group',
     },
     teamSize: '11-50',
-    funding: 'bootstrapped',
+    funding: 'Bootstrapped',
   },
   {
     id: '11',
@@ -270,7 +269,7 @@ export const communityStartups: CommunityStartup[] = [
     category: { id: 13, label: 'B2B Marketing', emoji: '📧' },
     tags: ['B2B', 'Marketing', 'Sales', 'Email'],
     links: {
-      website: '',
+      website: 'https://innoprospect.com/',
     },
     teamSize: '1-10',
     funding: 'Bootstrapped',
@@ -288,8 +287,6 @@ export const communityStartups: CommunityStartup[] = [
     category: { id: 8, label: 'AI/ML', emoji: '🤖' },
     tags: ['RPA', 'AI', 'SaaS', 'Automation'],
     links: {
-      website: '',
-      linkedin: 'https://www.linkedin.com/company/botix-hq',
     },
     teamSize: '1-10',
     funding: 'Bootstrapped',
@@ -307,7 +304,9 @@ export const communityStartups: CommunityStartup[] = [
     founders: [],
     category: { id: 11, label: 'Loyalty', emoji: '🤝' },
     tags: ['Loyalty', 'CRM', 'Retention'],
-    links: {},
+    links: {
+      website: 'https://fidelando.ar/',
+    },
     teamSize: '1-10',
     funding: 'Bootstrapped',
   },
