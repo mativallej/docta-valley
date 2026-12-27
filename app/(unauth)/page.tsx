@@ -3,6 +3,7 @@ import Hero from '@/features/hero';
 import Mission from '@/features/mission';
 import EventsList from '@/features/events-list';
 import { MembersWall, StartupsDirectory } from '@/features/directory';
+import Sierras from '@/features/sierras';
 import Sponsors from '@/features/sponsors';
 import { communityEvents } from '@/data/events';
 import { members } from '@/data/members';
@@ -19,6 +20,7 @@ export default function Home() {
       <Hero sponsor={heroSponsor} />
       <Mission />
       <EventsList events={communityEvents} />
+      <Sierras />
       <StartupsDirectory startups={communityStartups} />
       <MembersWall members={members} />
       <Sponsors sponsors={sponsors} />
