@@ -66,7 +66,7 @@ export default function Sierras() {
             id="sierras-titulo"
             className="text-[clamp(2.5rem,8.5vw,8rem)] font-bold leading-[1.08] tracking-[-0.06em] text-[var(--primary)]"
           >
-            Sierras, fernet
+            Cuarteto
             <br />y startups
           </h2>
           <p className="mt-5 text-lg font-medium text-[var(--fg)] md:text-2xl">Así se construye en Córdoba.</p>
