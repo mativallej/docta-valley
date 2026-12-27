@@ -33,7 +33,7 @@ export default function Mission() {
         <div className="container grid gap-10 px-4 py-16 md:grid-cols-[5fr_7fr] md:gap-16 md:py-24">
           <div className="flex flex-col items-start gap-8">
             <h2 className="text-3xl font-bold tracking-[-0.03em] text-[var(--fg)] md:text-5xl">
-              Un espacio para founders y builders
+              La comunidad de founders y builders de Córdoba
             </h2>
             <p className="max-w-[34ch] text-lg font-medium leading-snug text-[var(--fg)] md:text-xl">
               Tengas una startup andando, una idea o ganas de construir, este es tu lugar.

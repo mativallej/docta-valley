@@ -8,7 +8,7 @@ export interface NavItem {
 
 export const navItems: NavItem[] = [
   { label: 'Comunidad', href: '/#comunidad', showOnHeader: true, showOnFooter: true },
-  { label: 'Eventos', href: '/#events', showOnHeader: true, showOnFooter: true },
+  { label: 'Eventos', href: '/eventos', showOnHeader: true, showOnFooter: true },
   { label: 'Startups', href: '/startups', showOnHeader: true, showOnFooter: true },
   { label: 'Miembros', href: '/members', showOnHeader: true, showOnFooter: true },
   { label: 'Sponsors', href: '/#sponsors', showOnHeader: true, showOnFooter: true },

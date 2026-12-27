@@ -10,7 +10,7 @@ export const members: Member[] = [
     links: {
       twitter: 'https://x.com/mativallej_',
       linkedin: 'https://www.linkedin.com/in/mativallej/',
-      website: 'https://matiasvallejos.com',
+      website: 'https://www.matiasvallejos.com',
     },
   },
   {

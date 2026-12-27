@@ -56,7 +56,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: '/about', destination: '/#comunidad', permanent: false },
-      { source: '/events', destination: '/#events', permanent: false },
+      { source: '/events', destination: '/eventos', permanent: true },
       { source: '/:page(blog|guias|mentorias)', destination: '/', permanent: false },
     ];
   },

@@ -6,11 +6,13 @@ import { Button } from '@/components/ui/button';
 import { WhatsAppIcon } from '@/components/icons/whatsapp';
 import { members } from '@/data/members';
 import { WHATSAPP_URL } from '@/data/community';
+import { JsonLd } from '@/components/json-ld';
+import { breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/members' },
-  title: 'Miembros',
-  description: 'Founders, builders e inversores que forman parte de la comunidad Docta Valley.',
+  title: 'Founders y builders de Córdoba',
+  description: 'Quiénes son los founders, builders e inversores de Docta Valley, la comunidad tech de Córdoba, Argentina, y qué está construyendo cada uno.',
 };
 
 const linkLabels = { linkedin: 'LinkedIn', twitter: 'X', github: 'GitHub', website: 'Web' } as const;
@@ -18,6 +20,7 @@ const linkLabels = { linkedin: 'LinkedIn', twitter: 'X', github: 'GitHub', websi
 export default function MembersPage() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema('Miembros', '/members')} />
       <PageIntro
         title="Miembros"
         text="Founders, builders e inversores que hacen la escena."

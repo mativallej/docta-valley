@@ -60,7 +60,7 @@ export default function Hero({ sponsor }: { sponsor: Sponsor | null }) {
               Córdoba no espera. <span className="inline-block">Construye.</span>
             </p>
             <p className="mt-3 text-base text-[var(--fg)] md:text-lg">
-              Somos la comunidad de founders y builders tech de la ciudad.
+              Somos la comunidad de founders y builders tech de Córdoba, Argentina.
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
