@@ -25,15 +25,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_AR',
-    url: '/',
-    title: SITE.title,
-    description: SITE.description,
-    siteName: SITE.title,
+    siteName: SITE.name,
   },
   twitter: {
     card: 'summary_large_image',
-    title: SITE.title,
-    description: SITE.description,
   },
   robots: {
     index: true,

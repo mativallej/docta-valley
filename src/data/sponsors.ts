@@ -3,6 +3,8 @@ export interface Sponsor {
   url: string;
   /** Ruta dentro de /public. Usar un logo claro con fondo transparente para el hero. */
   logo?: string;
+  /** Isotipo sin texto, en verde oscuro y con fondo transparente: en la grilla se muestra junto al nombre. */
+  icon?: string;
   /** Una línea corta que acompaña al sponsor principal en el hero. */
   tagline?: string;
 }
@@ -11,4 +13,4 @@ export interface Sponsor {
 export const heroSponsor: Sponsor | null = null;
 
 /** Resto de los sponsors: se muestran en la grilla de la sección Sponsors. */
-export const sponsors: Sponsor[] = [];
+export const sponsors: Sponsor[] = [{ name: 'Tegu', url: 'https://tegu.ar', icon: '/logos/tegu-sponsor.png' }];

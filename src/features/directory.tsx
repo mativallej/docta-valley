@@ -62,7 +62,7 @@ export function MembersWall({ members }: { members: Member[] }) {
   return (
     <section id="members" className="container scroll-mt-14 px-4 pb-20 md:pb-28">
       <h2 className="mb-10 text-3xl font-bold tracking-[-0.03em] text-[var(--fg)] md:text-5xl">Quiénes somos</h2>
-      <ul className="grid grid-cols-3 gap-x-3 gap-y-6 md:grid-cols-5 md:gap-x-4 md:gap-y-8">
+      <ul className="grid grid-cols-2 gap-x-3 gap-y-6 md:grid-cols-5 md:gap-x-4 md:gap-y-8">
         {members.map((member) => {
           const href = member.links.linkedin || member.links.twitter || member.links.website || '/members';
           return (
@@ -73,7 +73,7 @@ export function MembersWall({ members }: { members: Member[] }) {
                     src={member.image_url}
                     alt=""
                     fill
-                    sizes="(max-width: 768px) 33vw, 270px"
+                    sizes="(max-width: 768px) 50vw, 270px"
                     className="object-cover grayscale transition duration-300 group-hover:grayscale-0 group-focus-visible:grayscale-0"
                   />
                 </span>

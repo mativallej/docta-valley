@@ -9,7 +9,7 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
 export default function Footer() {
   return (
     <footer className="overflow-hidden bg-[var(--bg)]">
-      <div className="px-4 pt-16 md:px-6 md:pt-24">
+      <div className="container px-4 pt-16 md:pt-24">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-[1fr_1fr_2fr]">
           <nav aria-label="Secciones" className="flex flex-col items-start">
             {navItems
@@ -43,7 +43,7 @@ export default function Footer() {
         </div>
         <p
           aria-hidden="true"
-          className="mt-16 whitespace-nowrap font-mono text-[13.2vw] md:-ml-[0.06em] md:text-[14.2vw] font-bold uppercase leading-[0.9] tracking-[-0.06em] text-[var(--primary)]"
+          className="mt-16 whitespace-nowrap font-mono text-[13.2vw] md:-ml-[0.06em] md:text-[min(14.2vw,204px)] font-bold uppercase leading-[0.9] tracking-[-0.06em] text-[var(--primary)]"
         >
           Docta Valley
         </p>

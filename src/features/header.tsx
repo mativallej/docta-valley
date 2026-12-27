@@ -15,7 +15,7 @@ export default function Header() {
       className="fixed top-0 z-50 w-full bg-[color-mix(in_srgb,var(--bg)_95%,transparent)] backdrop-blur"
       onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}
     >
-      <div className="flex h-[var(--header-h)] items-center justify-between px-4 md:px-6">
+      <div className="container flex h-[var(--header-h)] items-center justify-between px-4">
         <Link href="/" className="font-mono text-[15px] font-bold uppercase text-[var(--primary)]">
           Docta Valley
         </Link>

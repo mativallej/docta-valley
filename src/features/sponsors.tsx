@@ -49,7 +49,12 @@ export default function Sponsors({ sponsors }: { sponsors: Sponsor[] }) {
                     <Image src={sponsor.logo} alt={sponsor.name} fill sizes="240px" className="object-contain" />
                   </span>
                 ) : (
-                  <span className="font-mono text-lg font-bold">{sponsor.name}</span>
+                  <span className="flex items-center gap-3 text-2xl font-bold tracking-[-0.02em]">
+                    {sponsor.icon && (
+                      <Image src={sponsor.icon} alt="" width={48} height={48} className="h-12 w-12 object-contain" />
+                    )}
+                    {sponsor.name}
+                  </span>
                 )}
               </a>
             </li>

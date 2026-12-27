@@ -3,7 +3,7 @@ import { Event } from '@/types/events';
 export const communityEvents: Event[] = [
   {
     id: 1,
-    title: 'Docta Valley Inauguration',
+    title: 'Inauguración de Docta Valley',
     description: 'Evento inaugural para definir la comunidad.',
     date: '2025-01-17',
     time: '18:30',
@@ -15,7 +15,7 @@ export const communityEvents: Event[] = [
   },
   {
     id: 2,
-    title: 'First Major Meetup',
+    title: 'Primer gran meetup',
     description: 'Convocatoria con representantes de startups.',
     date: '2025-01-31',
     time: '19:00',
@@ -50,7 +50,7 @@ export const communityEvents: Event[] = [
   },
   {
     id: 5,
-    title: 'After Office #6 by Clickie',
+    title: 'After Office #6 con Clickie',
     description: 'Sexto encuentro, con el equipo de Clickie como invitado.',
     date: '2025-06-13',
     time: '18:30',
