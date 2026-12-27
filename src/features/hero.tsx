@@ -54,10 +54,10 @@ export default function Hero({ sponsor }: { sponsor: Sponsor | null }) {
           <div className="absolute inset-0 hidden bg-[linear-gradient(to_bottom,rgba(8,10,7,0.88)_0%,rgba(8,10,7,0.15)_38%,rgba(8,10,7,0.15)_50%,rgba(8,10,7,0.95)_88%)] md:block" />
         </div>
 
-        <div className="relative z-10 mt-auto flex flex-col gap-6 px-4 py-6 md:flex-row md:items-end md:justify-between md:px-10 md:pb-8">
+        <div className="relative z-10 mt-auto flex flex-col gap-6 px-4 py-6 md:px-10 md:pb-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-balance text-3xl font-semibold leading-[1.1] tracking-[-0.02em] text-[var(--fg)] md:text-5xl">
-              Córdoba no espera. Construye.
+            <p className="text-3xl font-semibold leading-[1.1] tracking-[-0.02em] text-[var(--fg)] md:text-5xl">
+              Córdoba no espera. <span className="inline-block">Construye.</span>
             </p>
             <p className="mt-3 text-base text-[var(--fg)] md:text-lg">
               Somos la comunidad de founders y builders tech de la ciudad.

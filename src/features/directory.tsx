@@ -33,7 +33,7 @@ export function StartupsDirectory({ startups }: { startups: CommunityStartup[] }
                   <span className="block text-lg font-semibold text-[var(--fg)] group-hover:text-[var(--primary)]">
                     {startup.name}
                   </span>
-                  <span className="line-clamp-2 text-[14px] leading-snug text-[var(--fg-muted)]">
+                  <span className="block text-[14px] leading-snug text-[var(--fg-muted)]">
                     {startup.description}
                   </span>
                 </span>

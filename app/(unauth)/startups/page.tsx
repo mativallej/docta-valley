@@ -6,6 +6,7 @@ import { communityStartups } from '@/data/startups';
 import { ADD_STARTUP_URL } from '@/data/community';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/startups' },
   title: 'Startups',
   description: 'Las startups que se construyen en la comunidad Docta Valley, en Córdoba, Argentina.',
 };

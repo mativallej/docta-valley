@@ -8,6 +8,7 @@ import { members } from '@/data/members';
 import { WHATSAPP_URL } from '@/data/community';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/members' },
   title: 'Miembros',
   description: 'Founders, builders e inversores que forman parte de la comunidad Docta Valley.',
 };

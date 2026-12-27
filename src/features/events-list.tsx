@@ -5,7 +5,7 @@ import type { Event } from '@/types/events';
 import { formatEventDate } from '@/utils/format-event-date';
 
 const rowClass =
-  'group grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-1 border-t border-[var(--border)] py-6 transition-colors hover:bg-[var(--surface)] md:grid-cols-[220px_1fr_280px_24px] md:px-4';
+  'group grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-1 border-t border-[var(--border)] py-6 transition-colors hover:bg-[var(--surface)] md:grid-cols-[170px_1fr_200px_24px] lg:grid-cols-[220px_1fr_280px_24px] md:px-4';
 
 export default function EventsList({ events }: { events: Event[] }) {
   const sorted = [...events].sort((a, b) => b.date.localeCompare(a.date));

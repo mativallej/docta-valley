@@ -35,25 +35,23 @@ export default function Mission() {
             <h2 className="text-3xl font-bold tracking-[-0.03em] text-[var(--fg)] md:text-5xl">
               Un espacio para founders y builders
             </h2>
+            <p className="max-w-[34ch] text-lg font-medium leading-snug text-[var(--fg)] md:text-xl">
+              Tengas una startup andando, una idea o ganas de construir, este es tu lugar.
+            </p>
             <Button size="lg" asChild>
               <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
                 Unirme a la comunidad
               </Link>
             </Button>
           </div>
-          <div>
-            <div className="relative aspect-[3/2] overflow-hidden rounded-[var(--radius-lg)]">
-              <Image
-                src="/events/evento-comunidad.jpeg"
-                alt="Encuentro de la comunidad Docta Valley en Córdoba"
-                fill
-                sizes="(max-width: 768px) 100vw, 780px"
-                className="object-cover object-[50%_70%]"
-              />
-            </div>
-            <p className="mt-5 max-w-[46ch] text-lg font-medium leading-snug text-[var(--fg)] md:text-xl">
-              Tengas una startup andando, una idea o ganas de construir, este es tu lugar.
-            </p>
+          <div className="relative aspect-[3/2] self-start overflow-hidden rounded-[var(--radius-lg)]">
+            <Image
+              src="/events/evento-comunidad.jpeg"
+              alt="Encuentro de la comunidad Docta Valley en Córdoba"
+              fill
+              sizes="(max-width: 768px) 100vw, 780px"
+              className="object-cover object-[50%_70%]"
+            />
           </div>
         </div>
         <ol className="container grid px-4 pb-16 md:grid-cols-3 md:pb-24">
