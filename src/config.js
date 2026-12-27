@@ -1,7 +1,7 @@
 const SITE = {
   name: 'Docta Valley',
 
-  origin: 'doctavalley.vercel.app',
+  origin: 'www.doctavalley.com.ar',
   basePathname: '/',
   trailingSlash: false,
 

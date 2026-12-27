@@ -20,6 +20,7 @@
     /* Secondary — Forest Green */
     --accent: #345939;
     --accent-bright: #4A7B51;
+    --accent-text: #7FB287;
     --secondary: #697355;
     --deep: #26402D;
 
@@ -59,8 +60,8 @@
     --radius-lg: 8px;
 
     /* Typography */
-    --font-display: 'Geist Mono', 'Courier New', monospace;
-    --font-body: 'Geist', 'Inter', sans-serif;
+    --font-display: var(--font-geist-mono), 'Courier New', monospace;
+    --font-body: var(--font-geist-sans), sans-serif;
 
     /* Layout */
     --container-max: 1400px;
@@ -92,4 +93,9 @@
     text-transform: uppercase;
     line-height: 1.2;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
