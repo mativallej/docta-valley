@@ -46,7 +46,7 @@ export default function MembersPage() {
             </h2>
             <p className="mt-1 text-[14px] leading-snug text-[var(--fg-muted)]">{member.bio}</p>
             {member.role === 'founder' && (
-              <p className="mt-1 text-[14px] leading-snug text-[var(--accent-text)]">Fundador de Docta Valley</p>
+              <p className="mt-1 text-[14px] leading-snug text-[var(--accent-text)]">Cofounder de Docta Valley</p>
             )}
             <ul className="mt-2 flex flex-wrap gap-x-4">
               {(Object.keys(linkLabels) as (keyof typeof linkLabels)[]).map((key) => {
