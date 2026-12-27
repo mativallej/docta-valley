@@ -1,0 +1,26 @@
+name: SEO watch
+
+# Mide producción todos los lunes. Sin secrets, sin npm ci y sin escribir en el repo:
+# si se rompe una invariante el job queda en rojo y GitHub avisa. La fila de la serie
+# la suma una persona con `node scripts/seo-watch.mjs --append`.
+on:
+  schedule:
+    - cron: '17 11 * * 1' # lunes 08:17 en Córdoba
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Medir producción
+        run: |
+          set -o pipefail
+          node scripts/seo-watch.mjs | tee -a "$GITHUB_STEP_SUMMARY"
