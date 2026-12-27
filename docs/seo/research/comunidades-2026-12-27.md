@@ -1,6 +1,6 @@
 # Research: cómo posicionan las comunidades y las marcas tipo Founders, Inc.
 
-**2026-12-27.** Hecho con búsqueda web y mirando los sitios, no con Perplexity: no hay conector en la sesión. El prompt para correrlo ahí está al final.
+**2026-12-27.** Hecho con búsqueda web y mirando los sitios, no con Perplexity: no hay conector en la sesión. Matías lo corrió después: ver el final.
 
 ## Qué hacen las comunidades de referencia
 
@@ -36,30 +36,18 @@ Es correlación, la publica un vendedor de herramientas y solo mira dominios con
 3. **Que nos nombren terceros:** miembros, sedes, mapas del ecosistema, prensa local.
 4. **"Founders" o "startups" siempre al lado de "builders":** solo, "builders Córdoba" trae constructoras.
 
-## Prompt para Perplexity
+## Qué sumó el research de Perplexity
 
-En modo Research. Guardar la respuesta con sus fuentes en esta carpeta.
+Informe completo: [`perplexity-2026-12-27.md`](perplexity-2026-12-27.md). Lo que cambiaba el plan lo comprobamos el mismo día:
 
-```text
-Investigá cómo comunidades de founders y builders sin fines de lucro o con marca fuerte
-(Founders Inc, South Park Commons, Buildspace, Entrepreneurs First, AI Tinkerers,
-Startup Grind y comunidades locales de América Latina) ganan visibilidad en Google y en
-respuestas de ChatGPT, Perplexity y Gemini.
+| Lo que dice | Qué encontramos |
+|---|---|
+| La home dice "+200 personas" | **Ya no.** Producción dice +300 |
+| Las startups y las fechas no se leen en la home | **Se leen.** Están como texto en el HTML de producción. Falta ver con la inspección de URL de Search Console qué recibió Google |
+| Nexa nos muestra con 200 miembros y 0 eventos | **Confirmado.** doctabuilders figura con 40 miembros |
+| Argentina.dev lista a doctabuilders y tiene formulario de alta | **Confirmado.** Nosotros no estamos entre las comunidades aliadas |
+| Los rastreadores de IA pueden estar bloqueados | **No por user-agent:** OAI-SearchBot, PerplexityBot, Googlebot y ClaudeBot reciben 200. No se probó desde sus IP |
+| No encontró las fechas de los encuentros #5 y #6 | Luma dice 6 y 13 de junio de 2025, igual que `src/data/events.ts` |
+| Hay un "Cowork + After Office" en DOCBA, viernes 4 de diciembre | **Sin confirmar.** El enlace que cita lleva al encuentro del 6 de junio de 2025. El 4 de diciembre de 2026 fue viernes. Lo tiene que decir Matías |
 
-Contexto: una comunidad de Córdoba, Argentina, con más de 300 miembros, 11 startups y
-eventos presenciales. Quiere ser la primera respuesta cuando alguien busca una comunidad
-de founders y builders en Córdoba, Argentina. No tiene presupuesto para anuncios.
-
-Contestá, con fuente y fecha para cada afirmación:
-1. Qué páginas les traen tráfico orgánico y qué hay en ellas.
-2. Qué hicieron en su primer año para que se las conociera, con ejemplos concretos.
-3. Quién las enlaza o las nombra, y cómo lo consiguieron.
-4. Cómo publican sus eventos y qué hacen con la página cuando el evento ya pasó.
-5. Qué evidencia hay, no opinión, de qué hace que un modelo recomiende una comunidad local.
-6. Qué comunidades de founders y tecnología están activas hoy en Córdoba, Argentina,
-   con fecha de su último evento.
-7. Qué medios, directorios y mapas del ecosistema de Córdoba y Argentina listan comunidades.
-
-Separá lo demostrado de lo que es recomendación de agencias. Si no encontrás datos sobre
-algo, decilo. Terminá con diez acciones ordenadas por impacto y esfuerzo.
-```
+Lo que confirma: nadie publica una fórmula para que una IA recomiende una comunidad, y los referentes se apoyan en eventos con página propia, personas visibles y aliados que los nombran.
