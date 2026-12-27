@@ -15,13 +15,17 @@ const builders = communityStats.find((stat) => stat.label === 'builders')?.value
 export const faqItems: FaqItem[] = [
   {
     question: '¿Qué es Docta Valley?',
-    answer: `Docta Valley es una comunidad sin fines de lucro de founders y builders tech de Córdoba, Argentina. Nació en enero de 2025 y reúne a más de ${builders} personas que comparten lo que construyen, se ayudan y lanzan startups desde la ciudad.`,
+    answer: `Docta Valley es una comunidad de founders y builders tech de Córdoba, Argentina. Nació en enero de 2025 y reúne a más de ${builders} personas que comparten lo que construyen, se ayudan y lanzan startups desde la ciudad.`,
   },
   {
     question: '¿Cómo me sumo a la comunidad?',
     answer:
       'Entrás al grupo de WhatsApp de Docta Valley y te presentás: quién sos y qué estás construyendo. Ahí se anuncian primero los encuentros.',
     links: [{ label: 'Entrar al grupo de WhatsApp', href: WHATSAPP_URL }],
+  },
+  {
+    question: '¿Tiene costo?',
+    answer: 'No. Sumarse a Docta Valley es gratis.',
   },
   {
     question: '¿Necesito tener una startup?',

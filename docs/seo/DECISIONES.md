@@ -4,23 +4,20 @@ Las cierra Matías. Solo se agrega: una decisión que cambia se anota abajo de l
 
 | # | Decisión | Estado |
 |---|---|---|
-| D-01 | Decir que la comunidad es "sin fines de lucro" | Cerrada, confirmar la redacción |
-| D-02 | ¿Sumarse es gratis? | **Abierta** |
+| D-01 | Decir que la comunidad es "sin fines de lucro" | Cerrada: no se dice |
+| D-02 | ¿Sumarse es gratis? | Cerrada: sí |
 | D-03 | Umbral para publicar una página por startup | **Abierta** |
-| D-04 | Guía de comunidades tech de Córdoba | **Abierta** |
+| D-04 | Guía de comunidades tech de Córdoba | Cerrada: no se hace |
 | D-05 | Página por evento | Cerrada |
 | D-06 | Enlace de sponsor a Tegu | Cerrada |
 
 ## D-01 · "Sin fines de lucro"
 
-Matías lo escribió el 2026-12-27 al describir la comunidad. El sitio lo dice en la description, en las preguntas frecuentes y en `llms.txt`.
-Describe cómo funciona, no una figura legal: por eso el JSON-LD no declara `nonprofitStatus`.
-**Falta:** confirmar que la frase va así. Se cambia en `src/config.js` y `src/data/faq.ts`.
+**Cerrada por Matías el 2026-12-27: no se pone.** Ni en los textos, ni en `llms.txt`, ni en el JSON-LD.
 
 ## D-02 · ¿Sumarse es gratis?
 
-doctabuilders contesta *"No. Sumarte es gratis"* en su sitio. Nosotros no lo decimos en ningún lado, y es una pregunta que la gente hace.
-**Respuesta esperada:** sí o no. Con un sí se agrega la pregunta "¿Tiene costo?".
+**Cerrada por Matías el 2026-12-27: sí, y se dice.** Está en la description y en la pregunta "¿Tiene costo?".
 
 ## D-03 · Página por startup
 
@@ -29,8 +26,7 @@ Founders, Inc. y South Park Commons tienen una página por empresa. Nosotros ten
 
 ## D-04 · Guía de comunidades tech de Córdoba
 
-Una página honesta que liste las comunidades de la ciudad, incluidas las otras, con qué hace cada una. Es el formato que un buscador y un modelo citan para *"qué comunidades hay en Córdoba"*.
-**El costo:** enlazar a competidores. **Recomendación:** hacerla, con criterio de inclusión a la vista y aclarando que la escribe Docta Valley.
+**Cerrada por Matías el 2026-12-27: no se hace.** No volver a proponerla.
 
 ## D-05 · Página por evento, cerrada el 2026-12-27
 
