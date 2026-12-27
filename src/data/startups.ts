@@ -5,7 +5,7 @@ export const communityStartups: CommunityStartup[] = [
   {
     id: '13',
     name: 'Tegu',
-    image_url: '/logos/tegu.jpeg',
+    image_url: '/logos/tegu-logo.jpeg',
     location: 'Córdoba, Argentina',
     description: 'Confianza que genera trabajo. Servicios del hogar con IA.',
     status: 'launched',
