@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/eventos' },
   title: 'Eventos de startups en Córdoba',
   description:
-    'Meetups, asados y after offices para founders y builders en Córdoba, Argentina. Los encuentros que organizó Docta Valley y cómo enterarte del próximo.',
+    'Meetups, asados y charlas para founders y builders en Córdoba, Argentina. Los encuentros que organizó Docta Valley y cómo enterarte del próximo.',
 };
 
 // Sin JSON-LD de Event a propósito: Google pide una página por evento y desaconseja marcar un listado.
@@ -24,7 +24,7 @@ export default function EventsPage() {
       <JsonLd data={breadcrumbSchema('Eventos', '/eventos')} />
       <PageIntro
         title="Eventos"
-        text="Meetups, asados y after offices para founders y builders en Córdoba."
+        text="Meetups, asados y charlas para founders y builders en Córdoba."
         action={
           <Button size="lg" className="h-12" asChild>
             <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">

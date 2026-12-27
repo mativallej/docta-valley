@@ -34,7 +34,7 @@ export const faqItems: FaqItem[] = [
   },
   {
     question: '¿Hacen eventos presenciales en Córdoba?',
-    answer: 'Sí. Docta Valley organiza meetups, asados y after offices para founders y builders en la ciudad de Córdoba.',
+    answer: 'Sí. Docta Valley organiza meetups, asados y charlas para founders y builders en la ciudad de Córdoba.',
     links: [{ label: 'Ver los eventos', href: '/eventos' }],
   },
   {
