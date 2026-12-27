@@ -55,9 +55,14 @@ export default function Hero({ sponsor }: { sponsor: Sponsor | null }) {
         </div>
 
         <div className="relative z-10 mt-auto flex flex-col gap-6 px-4 py-6 md:flex-row md:items-end md:justify-between md:px-10 md:pb-8">
-          <p className="max-w-[34ch] text-balance text-xl font-medium leading-snug text-[var(--fg)] md:text-3xl">
-            La comunidad que construye la escena tech de Córdoba.
-          </p>
+          <div>
+            <p className="text-balance text-3xl font-semibold leading-[1.1] tracking-[-0.02em] text-[var(--fg)] md:text-5xl">
+              Córdoba no espera. Construye.
+            </p>
+            <p className="mt-3 text-base text-[var(--fg)] md:text-lg">
+              Somos la comunidad de founders y builders tech de la ciudad.
+            </p>
+          </div>
           <div className="flex flex-col gap-3 sm:flex-row">
             <Button size="lg" className="h-12" asChild>
               <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">

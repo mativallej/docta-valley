@@ -38,15 +38,14 @@ export const communityStartups: CommunityStartup[] = [
     teamSize: '2-10',
     funding: 'Bootstrapped',
   },
-  // 2. Curval
+  // 2. Mercantis
   {
-    id: '1',
-    name: 'Curval',
-    image_url: '/logos/curval.jpeg',
+    id: '15',
+    name: 'Mercantis',
+    image_url: '/logos/mercantis.png',
     location: 'Córdoba, Argentina',
-    description: 'Copiloto de estudio universitario con IA.',
+    description: 'Creá tu tienda online y vendé por WhatsApp, con catálogo, stock y pedidos en un solo lugar.',
     status: 'launched',
-    launchDate: '2025-02-05',
     founders: [
       {
         id: '1',
@@ -54,20 +53,12 @@ export const communityStartups: CommunityStartup[] = [
         image_url: '/members/lucas-nasich.jpeg',
         linkedin: 'https://www.linkedin.com/in/lucasnasich/',
       },
-      {
-        id: '2',
-        name: 'Carla Palmieri',
-        image_url: '/members/carla-palmieri.jpeg',
-        linkedin: 'https://www.linkedin.com/in/carla-palmieri/',
-      },
     ],
-    category: { id: 1, label: 'EdTech', emoji: '📚' },
-    tags: ['AI', 'Productivity', 'Education'],
+    category: { id: 14, label: 'E-commerce', emoji: '' },
+    tags: ['Ecommerce', 'WhatsApp', 'SaaS'],
     links: {
-      github: 'https://github.com/techcba',
+      website: 'https://mercantis.io',
     },
-    teamSize: '2-10',
-    funding: 'Bootstrapped',
   },
   // 2. Laburen
   {
@@ -270,23 +261,6 @@ export const communityStartups: CommunityStartup[] = [
     tags: ['B2B', 'Marketing', 'Sales', 'Email'],
     links: {
       website: 'https://innoprospect.com/',
-    },
-    teamSize: '1-10',
-    funding: 'Bootstrapped',
-  },
-  {
-    id: '12',
-    name: 'Botix',
-    image_url: '/logos/botix.jpeg',
-    location: 'Córdoba, Argentina',
-    description:
-      'Plataforma en desarrollo que utiliza RPA e Inteligencia Artificial para automatizar tareas y procesos repetitivos, optimizando recursos y mejorando la eficiencia operativa de las empresas.',
-    status: 'development',
-    launchDate: '2024-11-01',
-    founders: [],
-    category: { id: 8, label: 'AI/ML', emoji: '🤖' },
-    tags: ['RPA', 'AI', 'SaaS', 'Automation'],
-    links: {
     },
     teamSize: '1-10',
     funding: 'Bootstrapped',

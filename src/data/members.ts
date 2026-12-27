@@ -76,7 +76,7 @@ export const members: Member[] = [
     id: '7',
     name: 'Carla Palmieri',
     role: 'member',
-    bio: '🚀 CTO & Co-Founder at Curval | 🌎 Córdoba, Argentina',
+    bio: 'Córdoba, Argentina',
     image_url: '/members/carla-palmieri.jpeg',
     links: {
       twitter: 'https://twitter.com/Carly23p',
@@ -98,7 +98,7 @@ export const members: Member[] = [
     id: '9',
     name: 'Luciano Juarez',
     role: 'member',
-    bio: '🤖 Founder at Botix | 🌎 Córdoba, Argentina',
+    bio: 'Córdoba, Argentina',
     image_url: '/members/luciano-juarez.jpeg',
     links: {
       twitter: 'https://twitter.com/juarezlucianoa',
