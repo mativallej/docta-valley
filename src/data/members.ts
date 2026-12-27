@@ -116,26 +116,4 @@ export const members: Member[] = [
       twitter: "https://x.com/jirios125",
     },
   },
-  {
-    id: '11',
-    name: 'Lucas Segurola',
-    role: 'member',
-    bio: 'Cofounder de Tegu',
-    image_url: '/members/lucas-segurola.jpeg',
-    links: {
-      linkedin: 'https://www.linkedin.com/in/lucassegurola/',
-      twitter: 'https://x.com/dev_luking',
-    },
-  },
-  {
-    id: '12',
-    name: 'Walter Ezequiel Obreque',
-    role: 'member',
-    bio: 'Full-Stack Software Engineer en Tegu',
-    image_url: '/members/ezequiel-obreque.jpeg',
-    links: {
-      linkedin: 'https://www.linkedin.com/in/walter-ezequiel-obreque-252aab181/',
-      twitter: 'https://x.com/ezequiel_obrek',
-    },
-  }
 ];

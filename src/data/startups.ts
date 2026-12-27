@@ -17,18 +17,6 @@ export const communityStartups: CommunityStartup[] = [
         image_url: '/members/matias-vallejos.jpg',
         linkedin: 'https://www.linkedin.com/in/mativallej/',
       },
-      {
-        id: '2',
-        name: 'Lucas Segurola',
-        image_url: '/members/lucas-segurola.jpeg',
-        linkedin: 'https://www.linkedin.com/in/lucassegurola/',
-      },
-      {
-        id: '3',
-        name: 'Walter Ezequiel Obreque',
-        image_url: '/members/ezequiel-obreque.jpeg',
-        linkedin: 'https://www.linkedin.com/in/walter-ezequiel-obreque-252aab181/',
-      },
     ],
     category: { id: 10, label: 'Marketplace' },
     tags: ['Marketplace', 'HomeServices', 'AI'],
